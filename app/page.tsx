@@ -6,31 +6,7 @@ export default function Home() {
   return (
     <main className="bg-[#f9fafc] text-gray-900 overflow-x-hidden">
 
- {/* ================= NAVBAR ================= */}
- <nav style={{
-  position: "fixed",
-  top: 0,
-  left: 0,
-  width: "100%",
-  display: "flex",
-  justifyContent: "center",
-  paddingTop: "10px",
-  zIndex: 50
-}}>
-  <div style={{
-    display: "flex",
-    gap: "60px",
-    fontSize: "18px",
-    fontWeight: 600,
-  }}>
-    
-    <a href="#home" className="navlink">Home</a>
-    <a href="#about" className="navlink">About</a>
-    <a href="#projects" className="navlink">Projects</a>
-    <a href="#contact" className="navlink">Contact</a>
-
-  </div>
-</nav>
+ 
 
 
 
