@@ -14,7 +14,7 @@ export default function Home() {
   width: "100%",
   display: "flex",
   justifyContent: "center",
-  paddingTop: "30px",
+  paddingTop: "20px",
   zIndex: 50
 }}>
   <div style={{
